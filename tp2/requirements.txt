@@ -1,0 +1,12 @@
+spacy
+pandas
+numpy
+joblib
+xgboost
+scikit-learn
+seaborn
+matplotlib
+nltk
+emoji
+notebook
+ipykernel
